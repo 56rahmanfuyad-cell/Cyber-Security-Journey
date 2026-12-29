@@ -1,5 +1,3 @@
-# Level 7 → 8 — Search for a word in a large file
-
 ## **Objective:** Find the password in `data.txt`, on the same line as the word `millionth`.
 
 **Command:**
@@ -10,6 +8,8 @@ data.txt
 bandit7@bandit:~$ grep millionth data.txt
 millionth	VR1ljMayciFxbnUokuQmJFw6QC9VKtub
 ```
+
+# Level 7 → 8 — Search for a word in a large file
 
 **Steps:**
 
